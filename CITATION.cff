@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "柄燭醫談（1867 年序京都大學藏寫本）轉錄 / Heishoku idan: Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-03",
+  "repository-code": "https://github.com/poplolioi11/heishoku-idan-kyoto-rb00004993",
+  "url": "https://github.com/poplolioi11/heishoku-idan-kyoto-rb00004993",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "Dutch Learning",
+    "蘭學",
+    "Chinese Medicine",
+    "漢醫",
+    "Western Medicine",
+    "西醫",
+    "Medical Translation",
+    "醫學翻譯",
+    "Medical Education",
+    "醫學教育",
+    "Historical Case Records",
+    "歷史病例",
+    "History of Acupuncture",
+    "針灸史",
+    "Yokohama",
+    "橫濱",
+    "Edo Period",
+    "江戶時代",
+    "Manuscripts",
+    "寫本",
+    "Katakana",
+    "片假名",
+    "柄燭醫談",
+    "秉燭醫談",
+    "Heishoku idan"
+  ],
+  "doi": "10.5281/zenodo.24766470"
+}

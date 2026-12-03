@@ -1,0 +1,4699 @@
+{
+  "title": "柄燭醫談（京都大學藏寫本 RB00004993）",
+  "creator": "Chu, Chen-Yu",
+  "orcid": "https://orcid.org/0009-0003-9738-6914",
+  "doi": "10.5281/zenodo.24766470",
+  "version": "0.1.0",
+  "historical_author": "喜多村直寛（栲窓）",
+  "historical_editor": null,
+  "publication_date": "2026-12-03",
+  "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004993",
+  "source_sha256": "4f3ed6d4f9f33da72c8bbc8c8674a5bb0fa228d6ced0cb95e8c99d8515fe5f93",
+  "coverage": {
+    "frames": 26,
+    "frames_per_volume": {
+      "1": 26
+    },
+    "status": "AI-assisted image review",
+    "restricted_columns": [
+      "p0020-R02",
+      "p0020-R03"
+    ]
+  },
+  "pages": [
+    {
+      "frame": 1,
+      "volume": 1,
+      "image_sha256": "678843184d22c4610dceea093579b8997d591901508f5b41ba1233b421abd5a2",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p1",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "函套",
+          "observations": [
+            "藍色函套正面，左題籤底署全。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "text": "柄燭醫談　全",
+              "kind": "cover-title",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 2,
+      "volume": 1,
+      "image_sha256": "f8c442de68624698be130e7f672c3bd3e8427e64e10d31240f9adf33c120c8a5",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p2",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "函套展開",
+          "observations": [
+            "左有外題，書背另署同題及「全」，下藏籤近折線。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "text": "柄燭醫談　全",
+              "kind": "spine-title",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小字籤沿摺線貼，字形不全，與外籤互看。"
+                }
+              ]
+            },
+            {
+              "id": "F02",
+              "text": "富士川本　ヘ30",
+              "kind": "shelfmark",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "text": "柄燭醫談　全",
+              "kind": "cover-title",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 3,
+      "volume": 1,
+      "image_sha256": "8e14b9c23fc406ef47e32bb44366512544f40e153108f31fabc9584deaf3cfcb",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p3",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "原封面斜攝",
+          "observations": [
+            "右上另貼藏籤；原封同第5幅，這幅保留側攝所見。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "text": "富士川本　ヘ30",
+              "kind": "shelfmark",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "text": "柄燭醫談　全",
+              "kind": "repeat-body",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 4,
+      "volume": 1,
+      "image_sha256": "5d1671bc39dc064d60a259f6ea07c3a45d0622a07e15e2afe8a17bab5477173b",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p4",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "封底斜攝",
+          "observations": [
+            "淺褐封底斜攝，線裝部分及書頁厚度可見，無正文。"
+          ],
+          "lines": []
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 5,
+      "volume": 1,
+      "image_sha256": "ffc45e791ce62c47d84f1dac9c6fceb7ab239e4db5fef48b7d54669d3f34d36a",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p5",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "原封面",
+          "observations": [
+            "原稿淺褐封面正攝，題籤及藏籤可見。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "text": "富士川本　ヘ30",
+              "kind": "shelfmark",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "text": "柄燭醫談　全",
+              "kind": "cover-title",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 6,
+      "volume": 1,
+      "image_sha256": "98bdd0156ab2ea25c27c8f09ee809833d951359cf494fab84b711acd80e2a55f",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p6",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "封面內側",
+          "observations": [
+            "右上貼藏標，本面無獨立正文。"
+          ],
+          "lines": [
+            {
+              "id": "R01",
+              "text": "富士川本　ヘ30",
+              "kind": "shelfmark",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        },
+        {
+          "side": "L",
+          "role": "外題與欄外記",
+          "observations": [
+            "右緣有一長欄草書及下方小署，左側外題印跡清楚。"
+          ],
+          "lines": [
+            {
+              "id": "L01",
+              "text": "草稿□□入雲□寫之付□□□",
+              "kind": "margin-note",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "右緣草記多處連筆且淡，缺位數僅示待辨的連續筆群，「草稿」「寫」均暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "text": "□□",
+              "kind": "byline",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "右緣末端小署草寫，現僅能見兩個形團。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "text": "柄燭醫談",
+              "kind": "heading",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 7,
+      "volume": 1,
+      "image_sha256": "822ca3129e78b248ac3e7499929ffd95994d57ed1c261a6c130ac7f7ef87ec4d",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p7",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "序前空面",
+          "observations": [
+            "紙面無獨立正文，近中縫處僅紙色、陰影及透背。"
+          ],
+          "lines": []
+        },
+        {
+          "side": "L",
+          "role": "序首",
+          "observations": [
+            "橙格漢文手寫自序。原黑斜點按字位保存，朱印及朱校另列。"
+          ],
+          "lines": [
+            {
+              "id": "L01",
+              "text": "柄燭醫談序",
+              "kind": "heading",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "text": "予蚤稟箕業少而學醫益自醫經經方至輓近諸書",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 5,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首字與藏印彼此疊壓。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "text": "莫不網羅抄讀以為醫道之蘊奧盡於此矣後聞西",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 17,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "text": "洋醫術之法愕然而驚焉然予不知洋字故弗能讀",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 5,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄首的洋與藏印線條相合。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "text": "其書迨見邦人譯説則曖昧鹵莽殆不堪披誦是以",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 2,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "迨與一小旁點相鄰，形體暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "text": "蓄疑有年矣頃從友人某得合信氏所著全體新論",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 5,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "text": "西醫略論婦嬰及内科新説等書數篇文章雅馴義",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 4,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "text": "理精到始得知彼邦醫術之精益始而驚次而疑者",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 12,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "form": "妙",
+                  "kind": "correction",
+                  "position": "欄右",
+                  "certainty": "uncertain",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第二處精字旁另有紅筆改註。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "text": "今乃渙然氷釋如撥雲霧覩白日焉方今醫家漢洋",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 6,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "text": "互競是丹非素彼是紛囂遂無歸一之説嗚呼何曾",
+              "kind": "preface",
+              "marks": [
+                {
+                  "after": 2,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "form": "橫側墨斜點",
+                  "kind": "source-stop",
+                  "position": "欄右",
+                  "certainty": "clear",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "最下二字讀何曾，末字草勢略大。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "text": "706174　昭15.9.5",
+              "kind": "stamp",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "年號第一字印筆密，暫依印形讀昭。"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "text": "京都帝國大學圖書印",
+              "kind": "seal",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "下部局部覆及橙格與黑寫序文。"
+                }
+              ],
+              "ink": "red"
+            },
+            {
+              "id": "L13",
+              "text": "富士川游寄贈",
+              "kind": "seal",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 8,
+      "volume": 1,
+      "image_sha256": "d6cdbcc7d9ba501ff8543a61d946e59f26d3ab8a79f3d7548425f9f558370eb8",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p8",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "序末面",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "懷之不担抑牛溲馬勃敗鼓之皮貯以俟用醫師之",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "mark",
+                  "form": "原字左橫見朱筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「担」下原有朱書細畫，依字形暫錄。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "良也苟有助于性命何論彼是況其於棊精粹微之",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「棊」下見木形，語讀存疑。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "術乎雖然是則亞細亞之治彼則歐羅巴之法所以",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "不能無少異同我醫經有異法方宜之論非亦以是",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "故耶今辨其理以述於此釐為一巻題曰柄燭醫談",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「釐」構件密集，暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "楚失齊得分析無遺庶幾後之學者棄頑固之見以",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "徵是非之公仰報天地好生之德是予所企望於博",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "mark",
+                  "form": "公下原朱色小三角插記",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 5,
+                  "kind": "marginalia",
+                  "form": "驅斯民、躋諸｜仁壽之域、",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "雅君子也",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "慶應三年丁卯菊月下浣龍尾山人香城識",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面序末，共九個實寫橙格欄，欄外上部有插字兩列，以朱三角接至 R07。「慶應三年丁卯菊月下浣」是序文署期。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "正文首面",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "柄燭醫談",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "江戸大塚隱醫龍尾園香城撰",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "mark",
+                  "form": "原寫分項空距",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "unspecified"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "一西洋ノ醫方本邦ヘ傳ル所古ハ和蘭ノ外ニ",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "mark",
+                  "form": "原寫分項空距",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "unspecified"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "通商ナキヲ以テ悉和蘭ノ外ニアルヿナシ邦",
+              "marks": [
+                {
+                  "after": 19,
+                  "kind": "mark",
+                  "form": "悉下至ナシ見朱斜線，原黑字仍可辨",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "人モ蘭語ヲ學テ僅ニ國語ニテ其書ヲ譯説ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "ルニ過ス且其説モ當今ノ如ニ精究セス因テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "古昔ハ蘭醫方ハ外科ニ益アリテ内治ニ用無",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "キト云ヲ定論トセリ今ハ文運ノ化大ニ開テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "西洋諸國航海セスト云ヿナシ且ハ其學術モ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面正文首，共九個實寫格欄；題與正文之間物理第三橙格欄原空。欄外左下原葉碼一。正文 L04 黑字有逐字朱校斜畫，照所見留墨字、朱校另層。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直接核京都固定的橙格抄本底圖。本欄等大假名留正文，旁小字與可辨筆點另錨。空白與透背分開。"
+      ]
+    },
+    {
+      "frame": 9,
+      "volume": 1,
+      "image_sha256": "f27a3379558ea97806886faf5979913a7d26986584d097bccc7290f436c0f34e",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p9",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "精微奥妙ヲ極テ在昔ノ比ニアラスサレ𪜈先",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "入主トナリテ尚半信半疑ノ人多シ因テ漢學",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "ノ醫ハ洋學ノ醫ヲ蔑視シ洋醫者流ハ漢醫ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "芻狗トナシ互ニ臂ヲ張リ目ヲ怒ラシテ矛盾",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "ヲ為セリ兩派ノ醫家共ニ卓識偉斷ノ人ナキ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「斷」墨線疊寫，暫依較深筆勢。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "ヲ以テ今ハ楚越ノ思ヲ為メ紛々然トメ其是",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "非ヲ决スルヿアラス予不敏ト雖𪜈蚤ニ箕裘",
+              "marks": [
+                {
+                  "after": 19,
+                  "kind": "mark",
+                  "form": "欄底原有墨塗及右側改書",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「裘」在原字右側，原底字受塗抹未定。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "ヲ承テ累世醫ヲ業トスレハ黙止スルニ忍ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "己ノ意ニ斯ツモアラント思ヘルヿヲ平心ニ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「斯ツ」次字筆勢細，暫錄。"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "公裁メ此ニ錄ス固ヨリ彼我ノ偏見ナキヿヲ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面十橙格欄，字體細小的補書與原塗墨出現在 R07 最後一格，保留更訂處；上部淡框不是正文。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "欲スレ𪜈固陋ニメ尚謬誤多カラン博雅ノ是",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "正ヲ冀フ而已",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "一本邦ノ醫藥上世ノヿハ姑置テ論セス中古以",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "來漢土ノ醫籍ヲ傳習メ皆悉ク其範圍ヲ出ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "ヿナシ今窃ニ是ヲ夷考スルニ凡國土闢テ必",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "人民アリ人民アリテ必疾病アルヿハ四海萬",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "國何レモ同シヿナリ其時ニ當テハ亦必神聖",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "出テ名醫ヲ生シ救療ノ方法ヲ",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "洋家所謂造化",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "之主是ナリ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "教ヘ設ルハ造化必然之理ナリサレハ今我",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "mark",
+                  "form": "原寫分項空距",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "unspecified"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "邦之治療ハ支那ノ法ヲ以本トスレハ是亞細",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面十橙格欄，L02 實為五字短列。L08 橙格內雙行原註，依兩側與上下序獨立錨定。左下手書葉碼二。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直接核京都固定的橙格抄本底圖。本欄等大假名留正文，旁小字與可辨筆點另錨。空白與透背分開。"
+      ]
+    },
+    {
+      "frame": 10,
+      "volume": 1,
+      "image_sha256": "fe4515d3be8a12fc6e44c9f5a1cc7c08d7558b80815f67d5c59f0f602a8e3f8b",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p10",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "亞州ノ治法ナリ徃古神聖漢土ノ醫方ヲ設テ",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "mark",
+                  "form": "原寫分項空距",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "unspecified"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「徃」左偏草形依原。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "草根木皮ヲ煎煮湯液トナシテ疾疚ヲ治シ數",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "千年來君王衆庶此法ニ因テ病ヲ療スルニ敢",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "テ夭枉札差ノ患ナシ本邦ニテモ上王公ヨ",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "mark",
+                  "form": "原寫分項空距",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "unspecified"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「札差」依筆形，亦可能為「札瘥」。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "リ下庶民ニ至ルマテ悉其術ニ因ラスト云ヿ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "ナシ是其土ニ相應セル治方ト稱スヘシ又西",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "洋醫方ハ本歐羅巴州ニ出テ是モ其古造化ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "主アリテ發明セシヿナラン踵事加精トテ漸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "〻ニ新知ヲ開テ多ハ金石製練ノ藥ヲ主ニメ",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "mark",
+                  "form": "「練」左筆有朱畫",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "草根木皮ノ煎剂ハ用サル法ナリ是又其土ニ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面十欄。R09 重複符由上一欄末「漸」跨欄而來，照原位保留；「練」另有朱校筆畫。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "相應セシ治術ナルヘシ但漢土ノ人ハ世ニ隨",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "テ誇誦脩飾ニ過テ遂ニ其本源ヲ失セル啻醫",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "mark",
+                  "form": "字間朱書ハ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "方ノミナラス故ニ漢ノ學文ハ其本源ニ溯ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "ヲ要トス西洋諸國ハ人〻新知ヲ開テ日〻ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "精微ニ臻ルナリ故ニ舊ヲ棄テ新ヲ取ルハ西",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "人ノ學風ナリ是其兩ナカラ齟齬矛盾シテ圓",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "枘方鑿ノ合セサル一據ナリ凡横目ノ民四支",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「據」草手繁疊，保留所見。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "九竅百骸アリテ人トナルモノ何レノ國カ藏",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "府血脈ノ同シカラスト云ヿアラン然𪜈風土",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "人情飲食衣服各其土地ニ宜ト不宜トアレハ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面十欄。L02 後段字間有朱書小ハ。格外淡斑與微墨不當欄文，左下原見手書葉碼三。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直接核京都固定的橙格抄本底圖。本欄等大假名留正文，旁小字與可辨筆點另錨。空白與透背分開。"
+      ]
+    },
+    {
+      "frame": 11,
+      "volume": 1,
+      "image_sha256": "a2132b083f3d6505e73b46a1a09ad5199f39609579c45403352fe26c0cac5d65",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p11",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "此其藥治モ少差別ナキヿヲ得サルナリ素問",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "ニモ異方法宜ノ論アリテ彼是ノ方法ヲ參互",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "考究シ其宜ヲ醞酌シテ用ユルヲ良醫ノ手段",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「醞」酉旁清楚，右上墨密。保留字形而不改通行辭。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "トセリ假令ハ傷寒ノ一病ニテ言ンニ桂麻榮",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "葛ノ類ヲ用テ支那日本ノ人ハ發表スルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "脚湯頭氷ノ法ヲ用テ西洋ノ人ハ發汗スヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "サレ𪜈我邦ノ人ニ桂麻ヲ與ヘ兼テ其証ニ因",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "テ湯水ヲ施セハ尚可ナラン洋人モ煎湯ニ堪",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "ルヿアレハ桂麻ヲ用テ不可ナルヿハアラシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "ト思フ我冀ハ吾邦諸家病人アランニハ漢洋",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面十欄，正文諸欄持續討論漢洋兩方並用，朱褐散斑不作句讀。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "二家ノ醫ヲ請シ漢方ヲ用ヒ洋術ヲモ施シヿ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末字長鈎與上一字直接續，暫作「ヿ」。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "ヲ決テ漢術ヲ用テ洋方ニ害アリ洋術ヲ施メ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "漢方ニ益ナシト云ヿハアルマシキ道理ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "一我日本ノ如キハ衣冠制度ヲ始メ百家衆技漢",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "唐ノ教ニ據ラスト云ヿナシ然レハ醫方ノ如",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "モ其方法ニ倣フハ勿論ナリサレ𪜈我國ハ四",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "方環海ノ地ニテ漁鹽之富饒ナレハ自ラ魚類",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "ヲ食ヿ多シ且其土肥壤ニメ五穀菜蔬皆膏沃",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "ニ過ク故ニ上古ノ聖神肉食ヲ禁シタルモ其",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "土ノ食物ヲ考究メ其宜ヲ教ラレタナリサレ",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "kana",
+                  "form": "ル",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面十欄，L04 首格「一」為原卷段首。L10 後「タ」下側附小ル，照位置保存。左下原手書葉碼四。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直接核京都固定的橙格抄本底圖。本欄等大假名留正文，旁小字與可辨筆點另錨。空白與透背分開。"
+      ]
+    },
+    {
+      "frame": 12,
+      "volume": 1,
+      "image_sha256": "ad1780021f2013e9cc7a040ae208a41530f6011d93cb5606656f197f126a090e",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p12",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "ハ醫師タルモノ其所ニ眼目ヲ付スンハアル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "ヘカラス此其煎煮湯剂ヲ主ニメ金石ノ類ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "多ク用サルモ一ニハ此等ノ所以モアルヘキ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "歟ト思ハル今一事ヲ舉テ言ンニ本邦ノ人ハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "稲米ヲ常ノ食トスレ𪜈西洋人ハ食ス五穀ヲ",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "mark",
+                  "form": "此格朱書「米」",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "以酒ヲ醸セ𪜈西洋人ハ飲ス此ヲ以視レハ其",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "藥術醫方モ自ラ差別ナキヿ能サルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "一凡當今ノ醫學ヲ為ンニ先四書五經ノ素讀畢",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "ラハ史記左傳等ヲ誦讀スヘシ然後素問靈樞",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "難經傷寒金匱本草并唐人ノ方書ヲ讀ヘシ其",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面十欄，R07 原止於ナリ，下一欄首格一另篇。R05 西洋人食物例中黑書五與朱書米分層，未統合兩字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "後ニ合信氏ノ著スル所全體新論西醫略論婦",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "嬰新説内科新説等ヲ研究メ旁海國圖誌博物",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "新編等ノ書ヲ渉獵スヘシ其人ノ才力ニ因テ",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "kana",
+                  "form": "數部",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "marginalia",
+                  "form": "△地理全志",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "書字側小字向下書「數部」，上欄三角及書名另記。"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "西洋書ヲ學ヘハ尤宜トス而後我醫經ノ實用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "ニ益アルヲ採リ杜撰無稽ノ言ヲ斥リ西洋内",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "景ノ論説治療ノ方法實際ニ有益ノヿヲ辨ヘ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "得テ是ヲ今日ニ施シ用ユルトキハ固陋偏頗",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "ノ見ナク自ラ大醫ノ塲合ニ至テ起死回生ノ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「塲」以影像所見偏旁留存。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "術モ自在ニ領會スヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "一本邦ノ譯説ヲ見ルニ撰人文學ナク固陋ノ見",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面十欄，左下原葉碼五。L03 上欄眉原以△附「地理全志」，位置在「博物新編等ノ書」附近，正文確切插入點不獨斷。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直接核京都固定的橙格抄本底圖。本欄等大假名留正文，旁小字與可辨筆點另錨。空白與透背分開。"
+      ]
+    },
+    {
+      "frame": 13,
+      "volume": 1,
+      "image_sha256": "6d3c6b3b9c0f7df371e943b5019e9199b05932718ec5ef54dbca97321ac0b1af",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p13",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "ヲ以編著スルユヘ雜穢鄙俚ニメ讀ニ堪ス譬ハ",
+              "marks": [
+                {
+                  "after": 20,
+                  "kind": "marginalia",
+                  "form": "以下一字低□ヘシ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "橙格右欄外有原稿版式批示。「低」後細草字未定。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "腦氣筋ヲ神經ト譯シ炎ヲ焮衝ト翻シタルハ文",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "義ヲ辨ヘス意譯ノ法ヲモ知ラス謎語ノ如キモ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "ノヲ自己ノ符牒ト為シタルナリ誠ニ隔靴掻痒",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "癡前説夢ノ類ニ近シ試ニ合信氏ノ著述ヲ見ヨ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "全體新論ハ南海陳修堂ノ同撰ナリ西醫略論等",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "ハ江寧陳茂材ノ同撰ナリ其人醫學アリテ文章",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "譯法ニモ達シタレハ文字典雅義理周密ニシテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "讀者ヲメ一覽了然如可掌ナラシム我邦醫ハ執",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "mark",
+                  "form": "可格右朱校指",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "拘固陋ニシテ只西洋ノ書ヲ奉メ開山祖師ト仰",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面十欄。R01 欄外墨批自右上直下，印橙線不當筆畫。R09 字格中黑書可與側朱校指分開。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "クマニテ自ラ漢ノ醫書ヲ讀テ是ヲ漢學ノ醫師",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "ニ商ルヿヲ知ラス其撰著鄙雜ニメ辭ヲ以意ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "達スルヿ能ス殆觀者ヲメ欠伸ヲ生セシム是ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "西洋ノ醫士ニ視ルニ其識見ノ廣狹幾層ヲ隔ツ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "ト云ヘシ是邦醫ノ遠ク洋人ニ及ハサル所以ナ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "リ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "一素靈難經ハ藏府五行ノ配當ヨリ血脈營衛ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "運行等ニ至テ博雜無稽ノ言多ト雖𪜈古聖ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "遺言存シタレハ其中ニ取ヘキヿモ亦多シ傷",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "寒論金匱要略ノ二書ハ實ニ造化ノ主亞細亞",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面十欄，L06 原見僅片假名リ一格，仍成獨欄。L07 原格首一開新條，左下原手書葉碼六。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直接核京都固定的橙格抄本底圖。本欄等大假名留正文，旁小字與可辨筆點另錨。空白與透背分開。"
+      ]
+    },
+    {
+      "frame": 14,
+      "volume": 1,
+      "image_sha256": "dbc424da7b904c652e2840609298001f905885f7f729597ac61fd27c472099d4",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p14",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "州ノ人ヲ救フ爲ニ設タル治療ノ書ナレハ醫",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "學者必讀スンハアル可ラス假令洋學ノ士ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "雖𪜈此ヲ一看セス〆我邦ノ治療ヲ爲ヘカラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "ス其他ハ唐世マテノ方書ヲ讀ヘシ是古經方",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ノ遺說アレハナリ宋元以下ハ私談臆說多シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "讀サルモ可ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "一中土ノ醫書徒ニ病名ヲ設テ實用ニ益ナシ中",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "風脚氣等ノ名少モ病証ニアタラス然𪜈積習",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "已ニ久ク俄ニ改カタシ合信氏ハ是等ノ名ヲ",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "kana",
+                  "form": "漢土",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "假テ其治療ノ法ヲ說タルハ人ヲ教ルニ巧ト",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "橙格正文十欄，R06 只書上半，R07 上欄格之「一」為段首。R09「是等」欄右見側插小字「漢土」，依位置記錄。橙版格線與背透淡影沒有列為字或圈點。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "謂ヘシ是亦邦人洋學ノ醫ノ漢土ノ言ヲ一概",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "抹撥スルト日ヲ同〆語ルヘカラス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "一內科新說ニ載スル所ノ藥材ハ七十餘味ニ過",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ス本草綱目ニハ殆二千餘種ニ及ヘリ是固有",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "名無用ノ品ナレ𪜈今古方ノ煎劑中所用ノ藥",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヲ攷ルニ凡百五十味ホトハ必用ノ品ナルヘ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "シ桂麻柴葛ノ發表芎歸芍□ノ治血ノ類迂遠",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "at": 11,
+                  "reading": "□",
+                  "reason": "上部從艹，下部勹樣，原字未定。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ノヨウナレ𪜈亞細亞藥ノ効功アルモノニテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "理外ノ理アリ方土ニ因テ効ノ有無ハ知ラサ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "レ𪜈我國人ニハ不可缺ノ品ト思ハルナリ猶",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "running-title",
+              "text": "七",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "annotation",
+              "text": "桂麻芎歸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "annotation",
+              "text": "ノミニテ未タ其理",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L14",
+              "kind": "annotation",
+              "text": "窮究セ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L03 段首「一」與本文上下齊。L07「芎歸芍□」末字待覆，以艹下字形暫存。L11 外版口小字「七」。L12–14 紙下緣突出的另紙批，格外自右至左，底部已出幅，不能推補。L12「麻」草筆一字，L13 中段草字依形暫讀。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 15,
+      "volume": 1,
+      "image_sha256": "e4a68028f2595ec2e82d931e13d1bd7b5f61982d3b6017872ef58012732fa2bb",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p15",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "supplementary-insert",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "annotation",
+              "text": "桂麻芎歸ニ効必ラス至理ノ存スル者ニ〆決シテ理外ノ理ニアラス但醫師粗陋ニ〆",
+              "marks": [
+                {
+                  "after": 32,
+                  "kind": "source-circle",
+                  "form": "墨橢圓囲書",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "at": 32,
+                  "reading": "粗陋ニ〆",
+                  "reason": "墨圍與文字疊筆，暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "F02",
+              "kind": "annotation",
+              "text": "漢土歷代",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "kind": "annotation",
+              "text": "習慣相仍",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F04",
+              "kind": "annotation",
+              "text": "ノミニ〆未タ其理ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F05",
+              "kind": "annotation",
+              "text": "窮究セサルノミ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "本幅為直幅補拍，拍全 p14L 向下垂出的批紙；上緣兩片橙格僅 p14 同一對開的下段，無新增正文，無重複著錄。F01 直條先讀，F02、F03 為其下方右側的小注／訂筆，F04、F05 為貼條左上段窄欄。F01 末組原筆有不規則橢圓墨圍，圍字暫辨「粗陋ニ〆」，字形不穩。F05 開頭黑小空圈為原筆。"
+          ]
+        }
+      ],
+      "limitations": [
+        "直幅補照 p14 左面紙下批條，重合的上下頁正文依 p14。紙下段加圈，圍中字存疑。"
+      ]
+    },
+    {
+      "frame": 16,
+      "volume": 1,
+      "image_sha256": "f81449439b929422abd75389bba5702b2895b6e7d44f4a3470fe89af26bc588e",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p16",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "識ノ洋醫ニ質シタキコトナリ",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "博",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "一西洋ノ醫書ヲ攷ルニ煎劑ハ至テ稀ナリ多ク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ハ金石製練ノ水酒等ヲ用ルナリ然ルニ今本",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "邦ノ洋學ノ醫ハ悉煎煮ノ藥ヲ與ヘ服セシム",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ルナリ其方ハ茅根大麥等ノ淡味ノ品ヲ配用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "シタリ或偶漢方ヲ用ルモ茯苓半夏等ノ淡薄",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "ニ過ス是邦人ノ積習ニテ煎劑ヲ用來リシヱ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "ヘ俗情ヲ怡ハシメン爲カ然レ𪜈其術ニ絶テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "無キコトヲ僞リ設ルハ人ヲ欺クノ術ニテ西洋",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "實學ノ上ニ在ルマシキコトト思ハル若煎劑ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "annotation",
+              "text": "西洋モ今ヨリ八九十年",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "annotation",
+              "text": "前ハ煎劑ヲ多ク用ヒシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R13",
+              "kind": "annotation",
+              "text": "𪜈其後日ヲ逐テ分",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R14",
+              "kind": "annotation",
+              "text": "析術ノ開ケタルニヨリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R15",
+              "kind": "annotation",
+              "text": "今ハ製煉ノ品ヲ主",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R16",
+              "kind": "annotation",
+              "text": "用シ煎劑ハ用ヒヌコ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R17",
+              "kind": "annotation",
+              "text": "トナリタリ是又治方",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R18",
+              "kind": "annotation",
+              "text": "ノ一變ナリ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R01「博」錄作「識」右側補字，實際連讀「博識」。R07–08 欄末起首依原格錄「ヱ／ヘ」。R11–18 格外上批，右至左獨立排列。正文是在地醫學用藥習慣的比較，保留原寫藥名及未量化的類別。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "與フヘキナラハ漢方ヲ用ヘキナリ其上ニ洋",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "藥ヲ兼用タランハ有益無害ノコトト知ヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "一毒藥攻邪穀肉菓菜爲養ト云コトハ素問運氣篇",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ノ語ナレ𪜈殆西洋ノ說ト符節ヲ合シタルカ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "如シ此ノ如キコト能ク穿鑿セハ何ホトモ有ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヘシ西洋學ノ醫士漢土ノ醫籍ヲ一看モ爲サ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "サルハ何等ノ心ニヤ不審シキコトナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "一漢人ノ書ニ頭腦ノ貴ト云コトハ略見ユレ𪜈知",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "覺運動ヲ腦ノ主宰スルト云コトハ絶テ無コトニ〆",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "西洋ノ說洵ニ千古未發ノ定論ト云ヘシ朱子",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "running-title",
+              "text": "八",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "annotation",
+              "text": "一西洋ニテハ粳糯共",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "annotation",
+              "text": "ニ常食トセス小麥",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L14",
+              "kind": "annotation",
+              "text": "粉ヲ捏〆パント爲メ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L15",
+              "kind": "annotation",
+              "text": "食スルナリ古來",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L11 版口外小字「八」。L12–15 格外上批，右至左獨立排列，此幅所見止於「古來」。L09 格末合形保留，橙線為原頁格。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 17,
+      "volume": 1,
+      "image_sha256": "069d33d156271f44ef67f5dfa044d52be4962875bf5b1f413d840dd2151820c9",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p17",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ノ語類ニ知覺ノ妙所是ヲ魂ト云運動ノ妙所",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "是ヲ魄ト云トアレハ乃漢ニ云魂魄ハ皆腦神",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ノ主ル所ナリ血脈管迴血管ハ漢ニ云營衞ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "義ナリ藏府ハ氣血ヲ通行シ飮食ヲ運化スル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "用ナルヲ漢人ハ思慮運動モ悉藏府ノハタラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "キト謂ヘルハ誤ナリ其他五行ノ配當脈位ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "論說本草ノ引經報使等皆許多無用ノ語ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "凡是等ノコトハ舊習ヲ一洗シテ西洋實學ニ歸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "スルヲ急務トス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "一當今邦人ノ病ヲ療センニ先舊來用テ効驗ア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "annotation",
+              "text": "麥ヲ五穀ノ長ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "annotation",
+              "text": "稱〆粳糯共ニ五",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R13",
+              "kind": "annotation",
+              "text": "穀ノ中ニハアラス然",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R14",
+              "kind": "annotation",
+              "text": "レ𪜈論語食夫稻",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R15",
+              "kind": "annotation",
+              "text": "衣夫錦ト錦稻相",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R16",
+              "kind": "annotation",
+              "text": "對〆美衣美食ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R17",
+              "kind": "annotation",
+              "text": "爲シ周禮ニ稻田使",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R18",
+              "kind": "annotation",
+              "text": "者アレハ古ヨリ南",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R19",
+              "kind": "annotation",
+              "text": "方ノ美食タルコト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R20",
+              "kind": "annotation",
+              "text": "疑ナシ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R11–20 為右面格外上批，與 p16L15「古來」連讀；書面位置照錄，淺色底格無朱點。R02「魄」依圖，R04 藏府不用後世字。R09 短欄為段末。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ル方ヲ撰テ處措スヘシ且西洋ノ藥中ニ付テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "其効驗著ク邦人ニモ必宜キ品ヲ硏究〆兼用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "ヘシ洋藥ニハ煎湯ト云モノ少キヱヘ邦人用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "來リシ湯液ヲ與テ可ナリ決〆洋藥ニ礙ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "コトアラス然ルヲ一概ニ漢方ハ効ナシナソ云",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヘルハ道理ヲ知ラヌ醫者ト云ヘシ尤宋元以",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "下ノ方ハ□方ナレハ長沙",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 4,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "上覆另紙，連續多文格不可見，單個方框標記遮覆區，見L12"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ノ方自然ト立タル者ト同カラス成ル",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "民生切",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "kana",
+                  "form": "故",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "丈ハ古方ヲ用ルヲ良トス洋藥ハ多ク金石草",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "木有毒ノ品ヲ製練〆其精液ヲ取ルコトナレハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "running-title",
+              "text": "九",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "annotation",
+              "text": "臆度牽強枉ケテ一種非ル",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L07 上覆紙條，L12 獨立著錄其文；單個方框為連續遮覆的錨，未以別本或語意補文。L08「民生切」為深墨附文，與本欄相疊，末部另見小字「故」。L11 外版口字「九」。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 18,
+      "volume": 1,
+      "image_sha256": "bab223c3d9a2a8e6118d0ad41e93749a2e5d4bd489ac783ae80facc6af609c2a",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p18",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "alternate-state",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "repeat-body",
+              "text": "ノ語類ニ知覺ノ妙所是ヲ魂ト云運動ノ妙所",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "repeat-body",
+              "text": "是ヲ魄ト云トアレハ乃漢ニ云魂魄ハ皆腦神",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "repeat-body",
+              "text": "ノ主ル所ナリ血脈管迴血管ハ漢ニ云營衞ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "repeat-body",
+              "text": "義ナリ藏府ハ氣血ヲ通行シ飮食ヲ運化スル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "repeat-body",
+              "text": "用ナルヲ漢人ハ思慮運動モ悉藏府ノハタラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "repeat-body",
+              "text": "キト謂ヘルハ誤ナリ其他五行ノ配當脈位ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "repeat-body",
+              "text": "論說本草ノ引經報使等皆許多無用ノ語ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "repeat-body",
+              "text": "凡是等ノコトハ舊習ヲ一洗シテ西洋實學ニ歸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "repeat-body",
+              "text": "スルヲ急務トス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "repeat-body",
+              "text": "一當今邦人ノ病ヲ療センニ先舊來用テ効驗ア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "repeat-body",
+              "text": "麥ヲ五穀ノ長ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "repeat-body",
+              "text": "稱〆粳糯共ニ五",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R13",
+              "kind": "repeat-body",
+              "text": "穀ノ中ニハアラス然",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R14",
+              "kind": "repeat-body",
+              "text": "レ𪜈論語食夫稻",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R15",
+              "kind": "repeat-body",
+              "text": "衣夫錦ト錦稻相",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R16",
+              "kind": "repeat-body",
+              "text": "對〆美衣美食ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R17",
+              "kind": "repeat-body",
+              "text": "爲シ周禮ニ稻田使",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R18",
+              "kind": "repeat-body",
+              "text": "者アレハ古ヨリ南",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R19",
+              "kind": "repeat-body",
+              "text": "方ノ美食タルコト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R20",
+              "kind": "repeat-body",
+              "text": "疑ナシ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "同 p17 右面同一葉同一版態的補拍，格內與格外上批俱無新增正文。全幅記錄原圖可見字；讀序勿連讀同文兩次。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "alternate-state",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "repeat-body",
+              "text": "ル方ヲ撰テ處措スヘシ且西洋ノ藥中ニ付テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "repeat-body",
+              "text": "其効驗著ク邦人ニモ必宜キ品ヲ硏究〆兼用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "repeat-body",
+              "text": "ヘシ洋藥ニハ煎湯ト云モノ少キヱヘ邦人用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "repeat-body",
+              "text": "來リシ湯液ヲ與テ可ナリ決〆洋藥ニ礙ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "repeat-body",
+              "text": "コトアラス然ルヲ一概ニ漢方ハ効ナシナソ云",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "repeat-body",
+              "text": "ヘルハ道理ヲ知ラヌ醫者ト云ヘシ尤宋元以",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "□テ製シタル方ナレハ長沙",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "本面L07欄頭受另紙遮覆，參閱p17L07，不補不見字"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "□地自然ト立タル者ト同カラス成ル",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "kana",
+                  "form": "故",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "欄上因訂紙覆格，保留實見地及其下原文"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "repeat-body",
+              "text": "丈ハ古方ヲ用ルヲ良トス洋藥ハ多ク金石草",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "repeat-body",
+              "text": "木有毒ノ品ヲ製練〆其精液ヲ取ルコトナレハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "repeat-body",
+              "text": "九",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "annotation",
+              "text": "ケテ一種非理ノ理ニ因リ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "annotation",
+              "text": "實ヲ天",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "同 p17 左面同一葉另紙移動後的版態；L07 浮紙之下新見「テ製シタル」等格，其他共同正文勿重複連讀。L12 是本幅 L07 上另紙字，L13 是 L08 上另紙字；兩張斷筆與橙格不串當同層。L11 外版口小字「九」。"
+          ]
+        }
+      ],
+      "limitations": [
+        "同 p17 的對開重拍。右面全部及左1–6、9–11 無新增可見內容；左7–8 露出原先被遮文字，兩片訂紙局部轉露記為左12–13。"
+      ]
+    },
+    {
+      "frame": 19,
+      "volume": 1,
+      "image_sha256": "0ddeb321f73ae4a12146b1aa947ba8e3a569b583c8f1cd1b115792be1c7fe737",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p19",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "alternate-state",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "repeat-body",
+              "text": "ノ語類ニ知覺ノ妙所是ヲ魂ト云運動ノ妙所",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "repeat-body",
+              "text": "是ヲ魄ト云トアレハ乃漢ニ云魂魄ハ皆腦神",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "repeat-body",
+              "text": "ノ主ル所ナリ血脈管迴血管ハ漢ニ云營衞ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "repeat-body",
+              "text": "義ナリ藏府ハ氣血ヲ通行シ飮食ヲ運化スル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "repeat-body",
+              "text": "用ナルヲ漢人ハ思慮運動モ悉藏府ノハタラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "repeat-body",
+              "text": "キト謂ヘルハ誤ナリ其他五行ノ配當脈位ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "repeat-body",
+              "text": "論說本草ノ引經報使等皆許多無用ノ語ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "repeat-body",
+              "text": "凡是等ノコトハ舊習ヲ一洗シテ西洋實學ニ歸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "repeat-body",
+              "text": "スルヲ急務トス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "repeat-body",
+              "text": "一當今邦人ノ病ヲ療センニ先舊來用テ効驗ア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "repeat-body",
+              "text": "麥ヲ五穀ノ長ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "repeat-body",
+              "text": "稱〆粳糯共ニ五",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R13",
+              "kind": "repeat-body",
+              "text": "穀ノ中ニハアラス然",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R14",
+              "kind": "repeat-body",
+              "text": "レ𪜈論語食夫稻",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R15",
+              "kind": "repeat-body",
+              "text": "衣夫錦ト錦稻相",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R16",
+              "kind": "repeat-body",
+              "text": "對〆美衣美食ト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R17",
+              "kind": "repeat-body",
+              "text": "爲シ周禮ニ稻田使",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R18",
+              "kind": "repeat-body",
+              "text": "者アレハ古ヨリ南",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R19",
+              "kind": "repeat-body",
+              "text": "方ノ美食タルコト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R20",
+              "kind": "repeat-body",
+              "text": "疑ナシ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "與 p17、p18 右面為同一正面而再拍；橙格和書眉批讀序相同，通讀時去重。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "alternate-state",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "repeat-body",
+              "text": "ル方ヲ撰テ處措スヘシ且西洋ノ藥中ニ付テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "repeat-body",
+              "text": "其効驗著ク邦人ニモ必宜キ品ヲ硏究〆兼用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "repeat-body",
+              "text": "ヘシ洋藥ニハ煎湯ト云モノ少キヱヘ邦人用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "repeat-body",
+              "text": "來リシ湯液ヲ與テ可ナリ決〆洋藥ニ礙ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "repeat-body",
+              "text": "コトアラス然ルヲ一概ニ漢方ハ効ナシナソ云",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "repeat-body",
+              "text": "ヘルハ道理ヲ知ラヌ醫者ト云ヘシ尤宋元以",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "下ノ方□醫理窟ヲ以□シタル方ナレハ長沙",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 3,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": 9,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "翻紙露出格中字。窟似穴頭下屈，附紙遮筆的格位分別置方框"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "repeat-body",
+              "text": "□自然□者ト同カラス成ル",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "kana",
+                  "form": "故",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": 3,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "此次翻紙寫照所見墨；對照 p17–18 左八補見相離格文"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "repeat-body",
+              "text": "丈ハ古方ヲ□トス洋藥ハ多ク金石草",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 5,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "L09附紙遮格之區依本幅局部不錄，p17與p18可查"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "repeat-body",
+              "text": "木有毒ノ品ヲ製練〆其精液ヲ取ルコトナレハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "repeat-body",
+              "text": "九",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "repeat-body",
+              "text": "實ヲ天",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "annotation",
+              "text": "牽強枉ケテ一種非理ノ理",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "與 p17、p18 左面為同葉第三種翻紙狀態。L07 此照露「醫理窟ヲ以」一段，L07其餘未見部分不用同葉字補。L12 為左八上另紙初段，L13 為跨左七至左九斜折細紙上現形；同紙剩餘參看 p17L12 和 p18L12。依本幅原圖直接視讀。"
+          ]
+        }
+      ],
+      "limitations": [
+        "同 p17、p18 的第三次翻紙重拍。左7 繼續露出格內文字，左13 保留斜折窄幅批紙；其他左欄與右面已見前幅。"
+      ]
+    },
+    {
+      "frame": 20,
+      "volume": 1,
+      "image_sha256": "042a585f81d5ca39aa59d960121d647f90d70e16e222480576070d49f1c5c4d8",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p20",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "分釐毫忽モ病ト相應セサル寸ハ必大害アリ故",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "一字低",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "其法ヲ詳ニスル寸ハ砒霜モ斑猫モ〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 15,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "〔略錄〕漢方ノ草根木皮ヲ煎劑ニ",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "爲シタルト同カラス然レドモ鄭玄カ周禮注ニ藥",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ハ辛苦ノモノニテ毒多トアリテ漢土ノ藥トテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "モ偏味ノ品ナレハ邪氣ヲ祛ルヘク補養ヲ爲ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "モノニハ非ス洋方ノ牛乳雞肉汁ヲ用テ補益ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "品ト爲ハ尤充レリ凡此等ノ類ハ其法ニ從ハスン",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ハアル可ラス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "一種痘ノ法ハ初疑フ人多ケレドモ近來ハ其再痘",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "marginalia",
+              "text": "先年",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "marginalia",
+              "text": "一佛蘭西人ミニエル",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "法人名片假名原讀候ミニエル，未以外部身份補。"
+                }
+              ]
+            },
+            {
+              "id": "R13",
+              "kind": "marginalia",
+              "text": "ロセツト云人橫濱港",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R14",
+              "kind": "marginalia",
+              "text": "ニ在テ病ニ罹リシコトアリ醫治ヲ乞ケルエハ洋學ノ醫士某ニヲ勸タルニ久ク日本ニ滯留シ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "勸上連體數筆未定。"
+                }
+              ]
+            },
+            {
+              "id": "R15",
+              "kind": "marginalia",
+              "text": "其風土ニ慣レタレハヤハリ日本ノ療治ヲ爲ス醫ノ藥ヲ服シタシト云フ因テ官ヨリ淺田",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R16",
+              "kind": "marginalia",
+              "text": "宗伯ト云醫師ニ命シテ治セシムルニ煎湯ヲ用テ効アリ其識見ノ卓絶ナルコト抑々",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R01 上端右方引線帶一字低之文字。R10 至左面種痘接文僅議當時的疑慮、漸見採納與普及主張。靠書心的正文外側數欄補記橫濱法國患者，自先年至抑々，接左面知ヘシ，與次幅正文可互證。朱色印格不作原句讀。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ノ患ナキコトヲ知テ嬰兒ニ大益アルコトヲ辨ヘ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "タリサレハ通邑大都ハ言ニ及ス僻境幽郷マ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "テモ初生ノ小兒アル毎ニ其々ノ役人等厚ク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "世話ヲ爲メ通天下ノ嬰兒種痘セヌハ無キヨ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ウニ爲タラハ痘ノ一病ハ根本ヲ絶ニ至ルヘ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "是生民ノ大幸ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "一癰疽ニ灸柄ヲ施シ小兒ニ灸法ヲ用ユルハ本",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "灸下右似扁，候柄，未據義校改。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "邦ノ治法ナレドモ徃々効アリ其他金瘡産科等",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "邦醫ノ治法亦宜トス此ニ洋法ノ長ヲ取テ補",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ハヽ兩全ナルヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "marginalia",
+              "text": "知ヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "marginalia",
+              "text": "一西洋ノ書ニ居所ヲ移シ治病ノ一術トセリ孟子ニ居移體養移氣トアリ誠ニ面白",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "體養移氣墨污，依筆序保留，不據通行本互換。"
+                }
+              ]
+            },
+            {
+              "id": "L13",
+              "kind": "marginalia",
+              "text": "キコトナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L14",
+              "kind": "running-title",
+              "text": "十",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L01–L06 續右面種痘論，為記當時作者的推廣意見。L07 另起本邦各科療法。右書心「知ヘシ」承右面外批，其左又另起居所轉移的小批。左側邊手寫十。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 21,
+      "volume": 1,
+      "image_sha256": "18bc2d5b7e94581fc3545237cef124e32c4e79ccbf16590e72db4bc23b7a121f",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p21",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "一針刺刺絡ノコトハ素靈以來諄々トメ説アリ針",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "治ノコトハ西洋ニハ絶テ無キコトナカラ先頃佛",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "蘭西ノミニエルトル橫濱港ニ在テ病ニ罹リ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "法人名存原面片假名，與上幅外批寫法並列。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "シトキ日本ノ針治ヲ爲シエレキテルノ理ア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ルヨシ謂トキクサレハ其病ニ益アルコト勿論",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "ナリ是洋家ト雖ドモ證ニ因テ用テ可ナリ又刺",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "絡ハ西洋蛭吮瀉血ノ法ヲ漢家ニモ用ヘシ如",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "此融會シ治療ヲ爲ス寸ハ彼我ノ見ナク大ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "濟生ニ益アリ總テ醫ノ藥ヲ用ルハ將ノ兵ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "用ルカ如ク其肯綮ニ中ルヲ要トス彼是兎角",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R02–R05 明記橫濱港法國病人、日式針治，並有エレキテル說法；出診者姓名與赴醫經過詳見上幅R11–R16的外批，正文及旁批分錄。R06–R10 評述不同醫家取用療法。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ニ執拗ヲ免カレサルハ抑愚ト謂ヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "一西洋醫人ノ用ル針刀機械ノ類ハ巧緻ヲ極テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "精密ナリ是其具ヲ借リ用スンハアルヘカラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "一割截之術治眼ノ法我邦人ノ西洋ニ及ハサル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "コト遠シ宜其人ニ就テ傳習スヘシ",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "宜右短筆近ク。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "一今漢洋ノ學ヲ爲セル醫術ノ士ヲ平心ニ夷攷ス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "平心所在兩格紙朱色較深，仍為正文；夷下筆草。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ルニ漢學ノ醫ハ西洋ノ醫術如何ヨリナルト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "云道理ヲ究ス徒ニ治療ニ益ナシト云テ少モ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "其書ヲ讀ミ其藥ヲ試ルコトヲ知ラス苟モ衞生",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "marginalia",
+              "text": "一脚氣ノ證ハ西洋ニハ絶テ無キ病ナリ是風土ニ因テ是有テ彼無ク彼有テ是無キ疾",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "marginalia",
+              "text": "モアルヘシ脚氣ノ方藥ハ晉唐以來詳シトノ説來テ大ニ効驗アレハ宜從ヘシ今洋",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "説以下一筆候來。"
+                }
+              ]
+            },
+            {
+              "id": "L13",
+              "kind": "marginalia",
+              "text": "家ノ杜撰ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L14",
+              "kind": "marginalia",
+              "text": "私意ヲ以テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L15",
+              "kind": "marginalia",
+              "text": "治療ヲ爲ハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L16",
+              "kind": "marginalia",
+              "text": "恐人命ヲ誤",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L17",
+              "kind": "marginalia",
+              "text": "ルコト多カラン",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L18",
+              "kind": "running-title",
+              "text": "十一",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L02–L06 西洋醫者的器械、外科和眼科學習。L07–L10 筆者評漢洋醫術學習。右側及上方七列為脚氣外批，依右至左順序收。左手寫十一。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 22,
+      "volume": 1,
+      "image_sha256": "f94bed29daffaef2764151ac4782e20d0d99b2ba369c1e674e45aade6333e321",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p22",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "司命ノ職タルモノ四海萬國濟救ノ術アリト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "聞ク寸ハ何ゾ其道ヲ研究セサルノ理アラン",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "其術ヲ究メ其理ヲ殫メ後其可否得失ヲ論ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "ルハ學者ノ本義ナルヘシ當今ノ如キハ含靈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ノ巨賊タルコトヲ免レスサテ洋學ノ醫士モ亦",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "然リ所謂楚則失齊亦未爲得ナリ兎モ角モ先",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "矣",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "漢籍ヲ讀テ其義ヲ詳ニシ然〆後ニ洋家ノ術",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "ヲ研究スヘシ合信氏編著ノ如キハ漢字ヲ假",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "テ洋學ヲ説クユヘ一覽了然ト〆五尺童子モ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "其理趣ヲ辨スヘシ是ヲコソ講説ニ好キモノ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R01–R10 論研究漢洋醫術，明見「合信氏編著」及漢字解說西學。R06 小字矣帶插入短筆，在失、齊間，讀可回圖。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ト云ナリ我洋學ノ醫士ノ如キハ漢ノ文字ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "我用ト爲コトヲ知ラス故ニ曖昧胡塗ノ譯説ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "爲ユヘ文義不通其言含糊不明ニ〆口吃者ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "モノ言フ如ク謎語符牒ヲ以テ外人ノ知ラザ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ルヲ利〆其道ニ無キ煎劑ヲ作リ世人ヲ誣欺",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "スルハ是奸詐ノ甚キモノナリ予冀ハ兩家ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "學士心ヲ濟救ノ一途ニ存シ彼是偏跛ノ見ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "去テ漢洋兩學ヲ精研シ互ニ長ヲ取リ短ヲ去",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "テ囘生肉骨ノ術ヲ施シ此民ヲ壽域ニ躋テ造",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "化好生ノ仁ニ答フ庶幾ハ國恩ノ萬一ヲ報",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "marginalia",
+              "text": "畛域ヲ分ツ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "marginalia",
+              "text": "コトナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "running-title",
+              "text": "十二",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L01–L07 論譯述文字及兩家醫者的傾向。L08「去テ」後原墨空圈確見，L08–L10 接主文收束。L11–L12 是版框上方兩列墨批，與欄文分開。左側手寫十二。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 23,
+      "volume": 1,
+      "image_sha256": "19038758972ea3ab4239f07aa759743dd8516de4b5f993cf14e5138ce44c3ee6",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p23",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "スヘシト云",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "予今歲六十四少年ノトキハ洋學方今ノ如",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "クナラス洋藥ヲ服スルモノ極テ稀ナリ壯",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "年ニ及テ國家洋醫藥ヲ用マシキ禁令ア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "リ故其術ヲ究ルコト能ス近比其令モ許サレ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "タリ且合信氏ノ編述アリヨリ西洋醫術ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "大略ヲ知ルニ足レリ柄燭ノ學日暮道遠ト",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "路",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "雖ドモ尚止ムニ勝レリ芻蕘ノ言萬一採ルヘ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "キアリ亦老耄ノ幸ナリ若此ヲ以世ニ罪ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "得ルハ固ヨリ辭セサル所ナリ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R02–R10 作者自述當年六十四歲，回顧洋藥使用、禁令、合信編述及自身學習。R04「テ」與「國」中間空一整格，保留版式資訊。R07 道右有墨字路，與正文分掛。主文明確終於R10「得ルハ固ヨリ辭セサル所ナリ」，該欄下方空格無墨。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "附示俗士比喩文",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "凡本邦人ノ飮食スルニハ必膳椀箸ノ三ツヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "備テ食餌ヲ爲コトナリ雙箸ヲ持テ物ヲ食コトハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "我國幼少ヨリ習覺テ蔬菜魚肉堅軟硬柔ヲ論",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "セス此ニテ用ヲ便スルハ此レ日本ノ國習ナ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "此後レ有局部灰斑，仍見勾形。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "リ海外諸國ニテハ刀錐匙ノ三ヲ備ヘサレハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "飮食スルコト能ス然レハ物各性アリテ我邦人",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ハ粳飯米酒ヲ用テ常トセリサレハ西洋ノ雞",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "粳處左部墨濃疑覆寫，之後飯字清晰。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "鴨牛豕モ惡シキ品ニハアラサレドモ先我國ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "飮饌ヲ備テ後此等ノ品ヲ食スルハ可ナリ藥",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "running-title",
+              "text": "十三",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L01 另起「附示俗士比喩文」為附篇界標，版框右第1欄空三格起題、題末下方留白。L02–L10 以本國海外不同餐具和飲食習慣為比喻，續至後幅。左框外見手寫十三。斜纖維痕不作句讀。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 24,
+      "volume": 1,
+      "image_sha256": "cc272978b9e8f924c33144eb0f5afeee8f950898d25506e3ad63336fb99e4772",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p24",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "餌モ亦又此ニ類スルコトアルヘシ昔年予カ弟",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "箱館ニアリテ佛蘭西ノ和春ト云ヘル人ニ和",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "夏",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "和右小字候夏，可為改筆，保留正文和。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "語ヲ傳習爲ヘキノ命アリアル時弟不快ニテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "學堂ヘ行コトアタハサレハ和春弟ノ役邸ニ來",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "夏",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "和右同見候夏，與R02相對。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "レリ因テ本膳ヲ饗應シタルニ種々ニ箸ヲ持テ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "漸ニ飮食ヲ畢リ其後兒女トモニ話シタルハ昔",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "西洋ニ鶴ト狸ト懇意ニナレタルコトアリアル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "日狸ヨリ鶴ヲ招テ馳走ヲ爲タリ其時ハ平皿",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "廣蓋ノ類ニ羹ヲ入テ出シタルニ狸ノ喙ハ短",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "キユヘ舌ニテヘロ〱ト舐リ畢ヌ鶴ハ喙長キ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "R01–R06 續附篇飲食比喻，記箱館、作者之弟習法語及法國人到其役邸受本膳招待。R02、R04 原字和右同有小校記。R06–R10 明起鶴與狸的故事。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ユヘ猝ニ吞コト能ス漸クニ〆食得タリ鶴甚殘",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "念ニ思ヒ此度ハ鶴ヨリ狸ヲ招タリ其時ハ花",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "生竹筒ヨウノ器ニ羹ヲ盛タリ鶴ハ長喙ユヘ",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "ケ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "速ニ喫シアレドモ狸ノ舌ハトヽカスユヘ甚難",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "義シタリ平日和春ヨリ弟ヲ請待ノ時ハ三道",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "具等ヲ備シユヘサソ〱込ラレタランカ今日",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "饗應ノ箸ニハ殆困弊セリ誠ニ狸鶴ノ交ニ近",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "シト語リキ此ハ比喩ノコトナレドモ物各其性ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "堪ルト堪サルトアリ醫家病家共ニ此所ニ心",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ヲ存〆醫藥ノ際ニ意ヲ用ナハ大ニ濟生ノ道",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "running-title",
+              "text": "十四",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "L01–L04 續鶴與狸以不同器皿盛羹，L05–L07 回到接待之實事，L08–L10 轉入作者用飲食比況醫病處置的收束。L03 生右可見小字ケ。左框外手寫十四。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 25,
+      "volume": 1,
+      "image_sha256": "98f38c8574557d8e198c8fe85bc9eebc9f89ca5a8df52676d81f2dda2fb7aafb",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p25",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "附篇末面",
+          "observations": [
+            "橙格內只寫一短欄，承前幅末欄。末字後另有孤立墨點。"
+          ],
+          "lines": [
+            {
+              "id": "R01",
+              "text": "ニ助アラン",
+              "kind": "kana-body",
+              "marks": [
+                {
+                  "after": 5,
+                  "form": "小墨點",
+                  "kind": "source-mark",
+                  "position": "欄底",
+                  "certainty": "uncertain",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ]
+        },
+        {
+          "side": "L",
+          "role": "封底內側",
+          "observations": [
+            "空白，靠中縫兩枚對映斑為紙損，無獨立書寫。"
+          ],
+          "lines": []
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 26,
+      "volume": 1,
+      "image_sha256": "51fa8f7e3e38d141417de5f07b705f4ba8cce5866bdb141c48f4566ca14c9a54",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004993/canvas/p26",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "原封底",
+          "observations": [
+            "褐色封底正攝，無可辨題字。"
+          ],
+          "lines": []
+        }
+      ],
+      "limitations": []
+    }
+  ],
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004993/manifest.json"
+}
